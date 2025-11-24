@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Users/esbelacroix/MAUI projects/SciCalc/obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/Entitlements.xcent /Users/esbelacroix/MAUI projects/SciCalc/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/SciCalc.app
